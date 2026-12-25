@@ -21,7 +21,7 @@
     dcterms:identifier "yago-annotated-facts" ;
 
     dcterms:title "YAGO annotated facts"@en ;
-    dcterms:description "This is a subset of the [YAGO 4 knowledge base](https://yago-knowledge.org/downloads/yago-4) ([paper](https://suchanek.name/work/publications/eswc-2020-yago.pdf)), based on Wikidata, [version from February 24, 2020](https://yago-knowledge.org/data/yago4/full/2020-02-24/). This dataset includes only the fact annotations in RDF-star, that is facts about facts. Each stream element corresponds to one item in Wikidata."@en ;
+    dcterms:description "This is a subset of the [YAGO 4 knowledge base](https://yago-knowledge.org/downloads/yago-4) ([paper](https://suchanek.name/work/publications/eswc-2020-yago.pdf)), based on Wikidata, [version from February 24, 2020](https://yago-knowledge.org/data/yago4/full/2020-02-24/). This dataset includes only the fact annotations, that is facts about facts, represented with RDF 1.2 triple terms. Each stream element corresponds to one item in Wikidata."@en ;
     dcterms:issued "2023-04-30"^^xsd:date ;
 
     # License and attribution
@@ -57,7 +57,7 @@
     rb:hasStreamElementCount 617768 ;
     stax:hasStreamTypeUsage [
         a stax:RdfStreamTypeUsage ;
-        rdfs:comment "The dataset can be viewed as a stream of graphs. Each graph corresponds to the RDF-star annotations of one Wikidata item."@en ;
+        rdfs:comment "The dataset can be viewed as a stream of graphs. Each graph corresponds to the RDF 1.2 annotations of one Wikidata item."@en ;
         stax:hasStreamType stax:subjectGraphStream
     ] , [
         a stax:RdfStreamTypeUsage ;
@@ -73,8 +73,8 @@
         ] ;
     ] ;
     rb:conformsToRdf11 false ;
-    rb:conformsToRdfStarDraft_20211217 true ;
+    rb:conformsToRdf12 true ;
     rb:usesGeneralizedRdfDatasets false ;
     rb:usesGeneralizedTriples false ;
-    rb:usesRdfStar true ;
+    rb:usesTripleTerms true ;
 .
